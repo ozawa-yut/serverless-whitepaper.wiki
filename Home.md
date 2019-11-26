@@ -17,7 +17,10 @@
 ### サーバーレスは安全だが、なぜ新しいソリューションが必要になるのか
 * サーバーレスは従来のアーキテクチャよりも、優れたセキュリティを提供しますが完全なセキュリティを提供しているわけでは有りません。
 * チームはインフラを意識せずアプリケーションの保護に集中することが出来ます。
-* 課題は、既存の多くのセキュリティツールでは
+* 課題は、既存の多くのセキュリティツールとベストプラクティス(WAF等)が、サーバーレスでは効果的ではないことです。
+
+## Serverless architectures abstract the underlying infrastructure, and affects the ability of security teams to control and monitor the application’s environment. 
+
 
 
 
