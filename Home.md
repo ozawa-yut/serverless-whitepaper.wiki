@@ -22,7 +22,7 @@
 ## Serverless architectures abstract the underlying infrastructure, and affects the ability of security teams to control and monitor the application’s environment. 
 * AlertMeのCTOであるJeremy Daly氏は「開発者はアプリケーションのセキュリティに責任を負う必要があり、WAFを使用する従来のアプリケーションでは、部分的にしか問題に対処できない」と述べています。
 * 開発者とDevSecOpsチームは以下に対処する必要があります。
-* * * 限られている可視性
+* > 限られている可視性
 
 
 
